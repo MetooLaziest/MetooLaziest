@@ -1,12 +1,17 @@
 # 你好，我是 Metoo
 
-我在网上分享产品心理学，也会在这里持续开源可以动手改的项目。如果你对某个产品设计有自己的判断，欢迎挑一个合适的项目，拉取源码，做成你设想的版本，再用它验证自己的想法。
-小红书账号：怪咖产品心理学
+我在小红书「怪咖产品心理学」分享产品观察，也把一些问题做成开源实验。比如，孩子和妈妈都问「我妈妈喜欢喝什么茶」，同一个家庭助手该去查谁？
 
-## 已开源的项目
+- **想玩一局 · 指尖断塔**　把手机横过来，伸出食指，在镜头前划掉怪兽发来的飞弹。摄像头画面只在本机处理。[打开试玩](https://metoolaziest.github.io/fingertip-cleave/) · [看手势识别源码](https://github.com/MetooLaziest/fingertip-cleave)
+- **想给 Agent 接上家庭记忆 · Family Recall**　在三代家庭示例里，孩子问到的是茉莉花茶，妈妈问到的是普洱茶。用 Python 就能复现，无需模型密钥。[运行三代家庭示例](https://github.com/MetooLaziest/family-recall#跑一遍)
+- **想做一只会成长的玩偶 · SOA 对话玩偶**　用 ESP32-S3 做一只按键说话的玩偶。从同一角色模板出发，两只玩偶也会各自积累记忆，在对话中养成不同的表达习惯。[看接线与部署](https://github.com/MetooLaziest/soa-voice-doll#1-准备硬件) · [看性格怎么成长](https://github.com/MetooLaziest/soa-voice-doll#五层-agent)
 
-- **Family Recall · 家庭人物记忆** 是一个给家庭对话助手用的 Agent Skill。孩子和妈妈各问一句「我妈妈爱喝什么茶？」，它会按说话人的亲属关系找到对应的人，再从本地记忆里查答案。[源码与三代家庭演示](https://github.com/MetooLaziest/family-recall)
+## 其他开源实验
 
-- **逆袭之书**是一款手机成长手账。「食迹」支持拍照记餐，核对食物和份量后就能把这一餐存进当天的账本。[项目源码](https://github.com/MetooLaziest/comeback-book) · [在线体验](https://metoolaziest.github.io/comeback-book/)
-- **SOA 对话玩偶**是一只用 ESP32-S3 搭建的语音玩偶。按住按钮说话，松开后听它回答。角色设定和音色都可以自己改。[项目源码](https://github.com/MetooLaziest/soa-voice-doll)
-- **回声原野 · Echo Wilds** 是一款致敬传奇精灵训练家 Ash（小智）的怪兽游戏。用自己的声音教伙伴出招，再带它去野外对战。欢迎投稿你设计的怪兽和技能特效。[项目源码](https://github.com/MetooLaziest/echo-wilds)
+| 项目 | 可以试什么 |
+| --- | --- |
+| [言路 · SayRoute VN](https://github.com/MetooLaziest/sayroute-vn) | 在末班车进站前，用自己的话决定要不要留下听完一盘磁带。打开剧情编辑器，还能看到这句话怎样走向编剧写好的结局。 |
+| [落拍 · Downbeat Hands](https://github.com/MetooLaziest/downbeat-hands) | 跟着鼓点举手、下挥，在怪兽抵达的一拍守住城门。[在线游玩](https://metoolaziest.github.io/downbeat-hands/) |
+| [逆袭之书 · 食迹](https://github.com/MetooLaziest/comeback-book) | 拍下一餐，补一句「昨晚米饭只吃了半碗」，核对日期和份量，再存进手机账本。[在手机上打开](https://metoolaziest.github.io/comeback-book/) |
+| [口语驯兽师 · Spoken Beast Trainer](https://github.com/MetooLaziest/spoken-beast-trainer) | 看中文、说英文，用读出的句子指挥怪兽出击，再把想复习的词带回营地。 |
+| [回声原野 · Echo Wilds](https://github.com/MetooLaziest/echo-wilds) | 亲口教苔耳狐听到「冲呀」就撞击，再到野外试试它能否听懂。也欢迎投稿原创怪兽和技能特效。 |
