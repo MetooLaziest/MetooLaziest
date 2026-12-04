@@ -2,7 +2,7 @@
 
 我在小红书「怪咖产品心理学」分享产品观察，也把一些问题做成开源实验。比如，孩子和妈妈都问「我妈妈喜欢喝什么茶」，同一个家庭助手该去查谁？
 
-- **想玩一局 · 指尖断塔**　把手机横过来，伸出食指，在镜头前划掉怪兽发来的飞弹。摄像头画面只在本机处理。[打开试玩](https://metoolaziest.github.io/fingertip-cleave/) · [看手势识别源码](https://github.com/MetooLaziest/fingertip-cleave)
+- **想试试隔空操控 · 指尖交互实验室**　横过手机，让镜头跟住食指。停在菜单上选中战斗，再在空中划掉怪兽的飞弹，试试同一根手指怎样既当光标又能出招。[横屏体验](https://metoolaziest.github.io/fingertip-cleave/) · [看手势识别源码](https://github.com/MetooLaziest/fingertip-cleave)
 - **想给 Agent 接上家庭记忆 · Family Recall**　在三代家庭示例里，孩子问到的是茉莉花茶，妈妈问到的是普洱茶。用 Python 就能复现，无需模型密钥。[运行三代家庭示例](https://github.com/MetooLaziest/family-recall#跑一遍)
 - **想做一只会成长的玩偶 · SOA 对话玩偶**　用 ESP32-S3 做一只按键说话的玩偶。从同一角色模板出发，两只玩偶也会各自积累记忆，在对话中养成不同的表达习惯。[看接线与部署](https://github.com/MetooLaziest/soa-voice-doll#1-准备硬件) · [看性格怎么成长](https://github.com/MetooLaziest/soa-voice-doll#五层-agent)
 
